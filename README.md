@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-## Production Build (Vercel-Ready)
+## Production Build
 
 ```bash
 npm run build
