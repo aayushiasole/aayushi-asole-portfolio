@@ -1,6 +1,6 @@
 # Aayushi Asole — Personal Portfolio & Digital Journal
 
-A Pinterest-inspired editorial personal portfolio built with **React.js**, **Vite**, **Tailwind CSS**, **React Router DOM**, **Framer Motion**, and **Lucide React**.
+An editorial personal portfolio built with **React.js**, **Vite**, **Tailwind CSS**, **React Router DOM**, **Framer Motion**, and **Lucide React**.
 
 ## Local Development
 
